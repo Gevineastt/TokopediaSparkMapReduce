@@ -1,0 +1,126 @@
+Using Spark's default log4j profile: org/apache/spark/log4j-defaults.properties
+26/12/05 15:59:39 INFO SparkContext: Running Spark version 3.1.1
+26/12/05 15:59:39 INFO ResourceUtils: ==============================================================
+26/12/05 15:59:39 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/05 15:59:39 INFO ResourceUtils: ==============================================================
+26/12/05 15:59:39 INFO SparkContext: Submitted application: TokopediaSparkMapReduce
+26/12/05 15:59:39 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/05 15:59:39 INFO ResourceProfile: Limiting resource is cpu
+26/12/05 15:59:39 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/05 15:59:39 INFO SecurityManager: Changing view acls to: M S I
+26/12/05 15:59:39 INFO SecurityManager: Changing modify acls to: M S I
+26/12/05 15:59:39 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 15:59:39 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 15:59:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(M S I); groups with view permissions: Set(); users  with modify permissions: Set(M S I); groups with modify permissions: Set()
+26/12/05 15:59:40 INFO Utils: Successfully started service 'sparkDriver' on port 63744.
+26/12/05 15:59:40 INFO SparkEnv: Registering MapOutputTracker
+26/12/05 15:59:41 INFO SparkEnv: Registering BlockManagerMaster
+26/12/05 15:59:41 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/05 15:59:41 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/05 15:59:41 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/05 15:59:41 INFO DiskBlockManager: Created local directory at C:\Users\M S I\AppData\Local\Temp\blockmgr-8e1b1213-1bc1-4dfb-ab11-58a46cf2f474
+26/12/05 15:59:41 INFO MemoryStore: MemoryStore started with capacity 366.3 MiB
+26/12/05 15:59:41 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/05 15:59:41 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/05 15:59:41 INFO SparkUI: Bound SparkUI to 0.0.0.0, and started at http://MSI:4040
+26/12/05 15:59:41 ERROR SparkContext: Failed to add file:/D:/Big%20Data/UTS2_BigData/TokopediaSparkMapReduce/target/scala-2.12/tokopediasparkmapreduce_2.12-0.1.0-SNAPSHOT.jar to Spark environment
+java.io.FileNotFoundException: Jar D:\Big%20Data\UTS2_BigData\TokopediaSparkMapReduce\target\scala-2.12\tokopediasparkmapreduce_2.12-0.1.0-SNAPSHOT.jar not found
+	at org.apache.spark.SparkContext.addLocalJarFile$1(SparkContext.scala:1935)
+	at org.apache.spark.SparkContext.addJar(SparkContext.scala:1989)
+	at org.apache.spark.SparkContext.$anonfun$new$12(SparkContext.scala:501)
+	at org.apache.spark.SparkContext.$anonfun$new$12$adapted(SparkContext.scala:501)
+	at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+	at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+	at org.apache.spark.SparkContext.<init>(SparkContext.scala:501)
+	at Main$.main(Main.scala:10)
+	at Main.main(Main.scala)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.spark.deploy.JavaMainApplication.start(SparkApplication.scala:52)
+	at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:951)
+	at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:180)
+	at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:203)
+	at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:90)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1030)
+	at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1039)
+	at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+26/12/05 15:59:42 INFO Executor: Starting executor ID driver on host MSI
+26/12/05 15:59:42 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 63791.
+26/12/05 15:59:42 INFO NettyBlockTransferService: Server created on MSI:63791
+26/12/05 15:59:42 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/05 15:59:42 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, MSI, 63791, None)
+26/12/05 15:59:42 INFO BlockManagerMasterEndpoint: Registering block manager MSI:63791 with 366.3 MiB RAM, BlockManagerId(driver, MSI, 63791, None)
+26/12/05 15:59:42 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, MSI, 63791, None)
+26/12/05 15:59:42 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, MSI, 63791, None)
+26/12/05 15:59:43 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 241.7 KiB, free 366.1 MiB)
+26/12/05 15:59:43 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 23.4 KiB, free 366.0 MiB)
+26/12/05 15:59:43 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on MSI:63791 (size: 23.4 KiB, free: 366.3 MiB)
+26/12/05 15:59:43 INFO SparkContext: Created broadcast 0 from textFile at Main.scala:13
+26/12/05 15:59:43 INFO SparkUI: Stopped Spark web UI at http://MSI:4040
+26/12/05 15:59:43 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/05 15:59:43 INFO MemoryStore: MemoryStore cleared
+26/12/05 15:59:43 INFO BlockManager: BlockManager stopped
+26/12/05 15:59:43 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/05 15:59:43 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/05 15:59:43 INFO SparkContext: Successfully stopped SparkContext
+Exception in thread "main" org.apache.hadoop.mapred.InvalidInputException: Input path does not exist: file:/user/input_reviews/tokopedia_reviews_mr.tsv
+	at org.apache.hadoop.mapred.FileInputFormat.singleThreadedListStatus(FileInputFormat.java:287)
+	at org.apache.hadoop.mapred.FileInputFormat.listStatus(FileInputFormat.java:229)
+	at org.apache.hadoop.mapred.FileInputFormat.getSplits(FileInputFormat.java:315)
+	at org.apache.spark.rdd.HadoopRDD.getPartitions(HadoopRDD.scala:205)
+	at org.apache.spark.rdd.RDD.$anonfun$partitions$2(RDD.scala:300)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.rdd.RDD.partitions(RDD.scala:296)
+	at org.apache.spark.rdd.MapPartitionsRDD.getPartitions(MapPartitionsRDD.scala:49)
+	at org.apache.spark.rdd.RDD.$anonfun$partitions$2(RDD.scala:300)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.rdd.RDD.partitions(RDD.scala:296)
+	at org.apache.spark.rdd.MapPartitionsRDD.getPartitions(MapPartitionsRDD.scala:49)
+	at org.apache.spark.rdd.RDD.$anonfun$partitions$2(RDD.scala:300)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.rdd.RDD.partitions(RDD.scala:296)
+	at org.apache.spark.rdd.MapPartitionsRDD.getPartitions(MapPartitionsRDD.scala:49)
+	at org.apache.spark.rdd.RDD.$anonfun$partitions$2(RDD.scala:300)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.rdd.RDD.partitions(RDD.scala:296)
+	at org.apache.spark.rdd.MapPartitionsRDD.getPartitions(MapPartitionsRDD.scala:49)
+	at org.apache.spark.rdd.RDD.$anonfun$partitions$2(RDD.scala:300)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.rdd.RDD.partitions(RDD.scala:296)
+	at org.apache.spark.rdd.MapPartitionsRDD.getPartitions(MapPartitionsRDD.scala:49)
+	at org.apache.spark.rdd.RDD.$anonfun$partitions$2(RDD.scala:300)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.rdd.RDD.partitions(RDD.scala:296)
+	at org.apache.spark.Partitioner$.$anonfun$defaultPartitioner$4(Partitioner.scala:78)
+	at org.apache.spark.Partitioner$.$anonfun$defaultPartitioner$4$adapted(Partitioner.scala:78)
+	at scala.collection.TraversableLike.$anonfun$map$1(TraversableLike.scala:238)
+	at scala.collection.immutable.List.foreach(List.scala:392)
+	at scala.collection.TraversableLike.map(TraversableLike.scala:238)
+	at scala.collection.TraversableLike.map$(TraversableLike.scala:231)
+	at scala.collection.immutable.List.map(List.scala:298)
+	at org.apache.spark.Partitioner$.defaultPartitioner(Partitioner.scala:78)
+	at org.apache.spark.rdd.PairRDDFunctions.$anonfun$reduceByKey$4(PairRDDFunctions.scala:322)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:414)
+	at org.apache.spark.rdd.PairRDDFunctions.reduceByKey(PairRDDFunctions.scala:322)
+	at Main$.main(Main.scala:24)
+	at Main.main(Main.scala)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.spark.deploy.JavaMainApplication.start(SparkApplication.scala:52)
+	at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:951)
+	at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:180)
+	at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:203)
+	at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:90)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1030)
+	at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1039)
+	at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)
+26/12/05 15:59:43 INFO ShutdownHookManager: Shutdown hook called
+26/12/05 15:59:43 INFO ShutdownHookManager: Deleting directory C:\Users\M S I\AppData\Local\Temp\spark-9e60b823-83fe-4e3a-a2bd-19947125cbd0
+26/12/05 15:59:43 INFO ShutdownHookManager: Deleting directory C:\Users\M S I\AppData\Local\Temp\spark-fcd0ee68-93a6-412d-b1cb-f4cdaf79ff07
